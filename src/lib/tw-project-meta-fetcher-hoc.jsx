@@ -6,8 +6,8 @@ import log from './log';
 import { setProjectTitle } from '../reducers/project-title';
 import { setAuthor, setDescription, setExtraProjectInfo, setRemixedProjectInfo } from '../reducers/tw';
 
-const API_URL = 'https://projects.penguinmod.com/api/v1/projects/getproject?projectID=$id&requestType=metadata';
-const API_REMIX_URL = 'https://projects.penguinmod.com/api/v1/projects/getremixes?projectId=$id';
+const API_URL = 'https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/getproject?projectID=$id&requestType=metadata';
+const API_REMIX_URL = 'https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/getremixes?projectId=$id';
 
 function APIProjectToReadableProject(apiProject) {
     return {
@@ -96,7 +96,7 @@ const TWProjectMetaFetcherHOC = function (WrappedComponent) {
                         this.props.onSetProjectTitle(title);
                     }
                     const authorName = data.author.username;
-                    const authorThumbnail = `https://projects.penguinmod.com/api/v1/users/getpfp?username=${data.author.username}`;
+                    const authorThumbnail = `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=${data.author.username}`;
                     this.props.onSetAuthor(authorName, authorThumbnail);
                     const instructions = data.desc || '';
                     const credits = data.notes || '';

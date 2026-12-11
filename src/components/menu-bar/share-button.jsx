@@ -28,7 +28,7 @@ const getProjectUri = () => new Promise(resolve => {
 const isUploadAvailable = async () => {
     let res = null;
     try {
-        res = await fetch('https://projects.penguinmod.com/api/v1/projects/canuploadprojects').then(res => res.json());
+        res = await fetch('https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/canuploadprojects').then(res => res.json());
     } catch {
         // failed to fetch entirely
         return false;
@@ -60,7 +60,7 @@ class ShareButton extends React.Component {
         this.handleMessageEvent(e);
     }
     async handleMessageEvent(e) {
-        if (!e.origin.startsWith(`https://penguinmod.com`)) {
+        if (!e.origin.startsWith(`https://blockaburra.pages.dev`) && !e.origin.startsWith(`https://blockaburra.is-a.dev`)) {
             return;
         }
 
@@ -149,7 +149,7 @@ class ShareButton extends React.Component {
 
             const projectTitle = encodeURIComponent(this.props.projectTitle);
             const url = location.origin;
-            window.open(`https://penguinmod.com/${targetPage}?name=${projectTitle}${editPiece}${remixPiece}&external=${url}`, '_blank');
+            window.open(`https://blockaburra.pages.dev/${targetPage}?name=${projectTitle}${editPiece}${remixPiece}&external=${url}`, '_blank');
         });
     }
     render() {
@@ -169,7 +169,7 @@ class ShareButton extends React.Component {
                 <div className={classNames(styles.shareContent)}>
                     {isEdit ? <FormattedMessage
                             defaultMessage="Upload Edits"
-                            description="Text for uploading edits for projects on PenguinMod"
+                            description="Text for uploading edits for projects on Blockaburra"
                             id="pm.menuBar.pmedit"
                         /> :
                         (isRemix ?

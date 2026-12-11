@@ -235,9 +235,9 @@ const ProjectFetcherHOC = function (WrappedComponent) {
     };
     ProjectFetcherComponent.defaultProps = {
         assetHost:
-            "https://asset-cdn.penguinmod.com/file/penguinmod-warm-tier-s2-cf",
+            "https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/asset",
         projectHost:
-            "https://projects.penguinmod.com/api/v1/projects/getProject?requestType=protobuf&projectID",
+            "https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/getproject?requestType=protobuf&projectID",
     };
 
     const mapStateToProps = (state) => ({

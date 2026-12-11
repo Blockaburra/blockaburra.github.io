@@ -959,7 +959,7 @@ class MenuBar extends React.Component {
                     <div className={styles.menuBarItem}>
                         <a
                             className={styles.feedbackLink}
-                            href="https://penguinmod.com"
+                            href="https://blockaburra.pages.dev"
                             rel="noopener noreferrer"
                             target="_blank"
                         >
