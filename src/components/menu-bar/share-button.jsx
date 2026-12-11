@@ -84,6 +84,15 @@ class ShareButton extends React.Component {
         }
     }
     componentDidUpdate(prevProps) {
+        // Navigating to a different project resets save/share state.
+        if (this.props.projectId !== prevProps.projectId &&
+            String(this.props.projectId) !== String(this.state.savedProjectId)) {
+            this.setState({
+                savedProjectId: null,
+                isPublic: null,
+                status: getToken() ? '' : 'Sign in to save'
+            });
+        }
         const becameChanged = this.props.projectChanged && !prevProps.projectChanged;
         const titleChanged = this.props.projectTitle !== prevProps.projectTitle;
         if ((becameChanged || titleChanged) && this.props.projectChanged) {
@@ -260,9 +269,9 @@ class ShareButton extends React.Component {
         return this.savePromise;
     }
 
-    async setShared(shared) {
+    async setShared(shared, idOverride) {
         const token = getToken();
-        const id = this.currentProjectId();
+        const id = idOverride || this.currentProjectId();
         if (!token || !id) return;
         const form = new FormData();
         form.append('projectID', id);
@@ -305,10 +314,11 @@ class ShareButton extends React.Component {
                 return;
             }
             // Make sure the latest work is saved before toggling sharing.
-            if (this.props.projectChanged || !this.currentProjectId()) {
-                await this.saveProject();
+            let id = this.currentProjectId();
+            if (this.props.projectChanged || !id) {
+                id = await this.saveProject();
             }
-            await this.setShared(this.state.isPublic !== true);
+            await this.setShared(this.state.isPublic !== true, id);
         } catch (err) {
             alert(`Could not save/share: ${err.message || err}`);
         } finally {
