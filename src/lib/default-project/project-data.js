@@ -60,13 +60,13 @@ const projectData = translateFunction => {
                 currentCostume: 0,
                 costumes: [
                     {
-                        assetId: '592bae6f8bb9c8d88401b54ac431f7b6',
+                        assetId: '8f2b304af49c9d432c0843b4a902af0f',
                         name: translator(messages.costume, { index: 1 }),
                         bitmapResolution: 1,
-                        md5ext: '592bae6f8bb9c8d88401b54ac431f7b6.svg',
+                        md5ext: '8f2b304af49c9d432c0843b4a902af0f.svg',
                         dataFormat: 'svg',
-                        rotationCenterX: 26,
-                        rotationCenterY: 47
+                        rotationCenterX: 64,
+                        rotationCenterY: 64
                     }
                 ],
                 sounds: [],

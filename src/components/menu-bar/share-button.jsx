@@ -100,6 +100,9 @@ class ShareButton extends React.Component {
         if (!window.vm.runtime) return;
         if (!window.vm.renderer) return;
 
+        // Open the tab synchronously so popup blockers do not eat it
+        // after the async thumbnail/canUpload checks below.
+        const uploadWindow = window.open('about:blank', '_blank');
         // get the project thumbnail
         await new Promise((resolve) => {
             getProjectThumbnail().then(dataUrl => {
@@ -126,8 +129,9 @@ class ShareButton extends React.Component {
             });
             if (!available) {
                 // error?
+                if (uploadWindow) uploadWindow.close();
                 console.warn('Project Server did not respond. Uploading is not available.');
-                alert('Uploading is currently unavailable. Please wait for the server to be restored.');
+                alert('Saving to Blockaburra is currently unavailable. Please wait for the server to be restored, or use File > Save to your computer.');
                 return;
             }
 
@@ -149,7 +153,12 @@ class ShareButton extends React.Component {
 
             const projectTitle = encodeURIComponent(this.props.projectTitle);
             const url = location.origin;
-            window.open(`https://blockaburra.pages.dev/${targetPage}?name=${projectTitle}${editPiece}${remixPiece}&external=${url}`, '_blank');
+            const uploadUrl = `https://blockaburra.pages.dev/${targetPage}?name=${projectTitle}${editPiece}${remixPiece}&external=${url}`;
+            if (uploadWindow) {
+                uploadWindow.location = uploadUrl;
+            } else {
+                window.open(uploadUrl, '_blank');
+            }
         });
     }
     render() {
@@ -168,7 +177,7 @@ class ShareButton extends React.Component {
             >
                 <div className={classNames(styles.shareContent)}>
                     {isEdit ? <FormattedMessage
-                            defaultMessage="Upload Edits"
+                            defaultMessage="Save edits to Blockaburra"
                             description="Text for uploading edits for projects on Blockaburra"
                             id="pm.menuBar.pmedit"
                         /> :
@@ -179,7 +188,7 @@ class ShareButton extends React.Component {
                                 id="gui.menuBar.remix"
                             /> :
                             <FormattedMessage
-                                defaultMessage="Upload"
+                                defaultMessage="Save to Blockaburra"
                                 description="Label for project share button"
                                 id="pm.menuBar.pmshare"
                             />)}

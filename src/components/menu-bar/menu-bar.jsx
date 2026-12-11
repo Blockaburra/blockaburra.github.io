@@ -480,7 +480,7 @@ class MenuBar extends React.Component {
                         {this.props.onClickLogo ? (
                             <div className={classNames(styles.menuBarItem)}>
                                 <img
-                                    alt="Scratch"
+                                    alt="Blockaburra"
                                     className={classNames(styles.scratchLogo, {
                                         [styles.clickable]: typeof this.props.onClickLogo !== 'undefined'
                                     })}
@@ -949,12 +949,14 @@ class MenuBar extends React.Component {
                         ) : []))}
                     </div>
                     <div className={styles.menuBarItem}>
-                        {this.props.isShowingProject && this.props.canEditTitle ?
-                            (<ShareButton
-                                className={styles.menuBarButton}
-                                isShared={this.props.isShared}
-                            />)
-                            : (null)}
+                        {/* Blockaburra: always show Save/Share. Gating this on
+                            isShowingProject/canEditTitle hid it in the
+                            playground editor, leaving only
+                            "Save to your computer". */}
+                        <ShareButton
+                            className={styles.menuBarButton}
+                            isShared={this.props.isShared}
+                        />
                     </div>
                     <div className={styles.menuBarItem}>
                         <a

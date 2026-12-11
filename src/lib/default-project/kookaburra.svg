@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Blockaburra kookaburra">
+  <title>Blockaburra kookaburra</title>
+  <!-- Original Blockaburra artwork: kookaburra on a coding block -->
+  <rect x="18" y="78" width="92" height="34" rx="10" fill="#e08a2e"/>
+  <rect x="38" y="66" width="34" height="16" rx="7" fill="#e08a2e"/>
+  <circle cx="34" cy="95" r="5" fill="#fff6e8" opacity=".85"/>
+  <circle cx="94" cy="95" r="5" fill="#fff6e8" opacity=".85"/>
+  <path d="M40 78c-4-20 6-40 24-46 15-5 30 3 35 17 4 12-2 24-13 29H40z" fill="#0e7c86"/>
+  <path d="M52 78c2-14 12-24 26-27 3 12-3 23-14 27H52z" fill="#fff6e8"/>
+  <path d="M88 40l30 8-27 10c-4-5-5-12-3-18z" fill="#3a2e2a"/>
+  <path d="M62 34c3-9 10-15 19-17-2 8-7 14-14 18z" fill="#5d8a66"/>
+  <circle cx="82" cy="47" r="6" fill="#fff"/>
+  <circle cx="84" cy="47" r="3.2" fill="#223"/>
+  <path d="M46 58c8-3 16 0 20 7-8 3-16 0-20-7z" fill="#e08a2e"/>
+  <path d="M36 70c-9 3-15 10-17 19 9-1 16-6 20-13z" fill="#0a5c66"/>
+  
+</svg>
