@@ -177,11 +177,11 @@ module.exports = [
             }),
             new HtmlWebpackPlugin({
                 chunks: ['player'], template: 'src/playground/index.ejs', filename: 'index.html',
-                title: 'Blockaburra - A mod of PenguinMod', ...htmlWebpackPluginCommon
+                title: 'Blockaburra - Editor', ...htmlWebpackPluginCommon
             }),
             new HtmlWebpackPlugin({
                 chunks: ['fullscreen'], template: 'src/playground/index.ejs', filename: 'fullscreen.html',
-                title: 'Blockaburra - A mod of PenguinMod', ...htmlWebpackPluginCommon
+                title: 'Blockaburra - Editor', ...htmlWebpackPluginCommon
             }),
             new HtmlWebpackPlugin({
                 chunks: ['embed'], template: 'src/playground/index.ejs', filename: 'embed.html',
