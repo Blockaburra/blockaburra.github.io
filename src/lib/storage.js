@@ -7,6 +7,17 @@ import missingProject from "./tw-missing-project";
  * Wrapper for ScratchStorage which adds default web sources.
  * @todo make this more configurable
  */
+// Private projects: Home passes a short-lived, project-scoped access token
+// as ?bauth= when opening the editor (different origin, so it cannot read
+// Home's localStorage token). Keep it for this tab session only.
+export function blockaburraAuthQuery(prefix = "?") {
+    try {
+        const fromUrl = new URLSearchParams(location.search).get("bauth");
+        if (fromUrl) sessionStorage.setItem("blockaburra_bauth", fromUrl);
+        const token = fromUrl || sessionStorage.getItem("blockaburra_bauth");
+        return token ? `${prefix}bauth=${encodeURIComponent(token)}` : "";
+    } catch { return ""; }
+}
 class Storage extends ScratchStorage {
     constructor() {
         super();
@@ -70,7 +81,7 @@ class Storage extends ScratchStorage {
     }
     getProjectGetConfig(projectAsset) {
         // projectHost ends in "projectID", so we add the equals
-        return `${this.projectHost}=${projectAsset.assetId}`;
+        return `${this.projectHost}=${projectAsset.assetId}${blockaburraAuthQuery()}`;
     }
     setAssetHost(assetHost) {
         this.assetHost = assetHost;
@@ -80,14 +91,14 @@ class Storage extends ScratchStorage {
             return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;
         }
 
-        return `${this.assetHost}/${this.projectId}_${asset.assetId}.${asset.dataFormat}`;
+        return `${this.assetHost}/${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery()}`;
     }
     getAssetBackupGetConfig(asset) {
         if (!this.projectId) {
             return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;
         }
 
-        return `https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/backupassetget?asset_name=${this.projectId}_${asset.assetId}.${asset.dataFormat}`;
+        return `https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/backupassetget?asset_name=${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery("&")}`;
     }
     getScratchAssetGetConfig(asset) {
         return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;

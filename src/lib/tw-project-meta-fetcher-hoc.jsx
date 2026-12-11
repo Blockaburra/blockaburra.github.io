@@ -19,7 +19,15 @@ function APIProjectToReadableProject(apiProject) {
     }
 }
 
-const fetchProjectMeta = projectId => fetch(API_URL.replace('$id', projectId))
+const bauthQuery = () => {
+    try {
+        const fromUrl = new URLSearchParams(location.search).get('bauth');
+        if (fromUrl) sessionStorage.setItem('blockaburra_bauth', fromUrl);
+        const token = fromUrl || sessionStorage.getItem('blockaburra_bauth');
+        return token ? `&bauth=${encodeURIComponent(token)}` : '';
+    } catch { return ''; }
+};
+const fetchProjectMeta = projectId => fetch(API_URL.replace('$id', projectId) + bauthQuery())
     .then(r => {
         if (r.status === 404) {
             throw new Error('Probably unshared (API returned 404)');
