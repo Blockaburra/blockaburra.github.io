@@ -27,7 +27,14 @@ const bauthQuery = () => {
         return token ? `&bauth=${encodeURIComponent(token)}` : '';
     } catch { return ''; }
 };
-const fetchProjectMeta = projectId => fetch(API_URL.replace('$id', projectId) + bauthQuery())
+const authHeaders = () => {
+    try {
+        const token = localStorage.getItem('token');
+        return token ? {Authorization: `Bearer ${token}`} : {};
+    } catch (e) { return {}; }
+};
+const fetchProjectMeta = projectId => fetch(API_URL.replace('$id', projectId) + bauthQuery(),
+    {headers: authHeaders()})
     .then(r => {
         if (r.status === 404) {
             throw new Error('Probably unshared (API returned 404)');
@@ -111,9 +118,10 @@ const TWProjectMetaFetcherHOC = function (WrappedComponent) {
                     if (instructions || credits) {
                         this.props.onSetDescription(instructions, credits);
                     }
-                    if (
-                        rawData.public === true
-                    ) {
+                    // Set extra info for private projects too, so the
+                    // editor knows the author (own project = autosave
+                    // target) and whether it is currently shared.
+                    if (true) {
                         this.props.onSetExtraProjectInfo(
                             !rawData.softRejected,
                             String(rawData.remix) !== '0',
@@ -122,7 +130,8 @@ const TWProjectMetaFetcherHOC = function (WrappedComponent) {
                             authorName,
                             new Date(rawData.lastUpdate),
                             new Date(rawData.date),
-                            rawData.lastUpdate !== rawData.date
+                            rawData.lastUpdate !== rawData.date,
+                            rawData.public === true
                         );
 
                         if (String(rawData.remix) !== '0') {
@@ -202,7 +211,7 @@ const TWProjectMetaFetcherHOC = function (WrappedComponent) {
             instructions,
             credits
         })),
-        onSetExtraProjectInfo: (accepted, isRemix, remixId, tooLarge, author, releaseDate, uploadDate, isUpdated) => dispatch(setExtraProjectInfo({
+        onSetExtraProjectInfo: (accepted, isRemix, remixId, tooLarge, author, releaseDate, uploadDate, isUpdated, isPublic) => dispatch(setExtraProjectInfo({
             accepted,
             isRemix,
             remixId,
@@ -210,7 +219,8 @@ const TWProjectMetaFetcherHOC = function (WrappedComponent) {
             author,
             releaseDate,
             uploadDate,
-            isUpdated
+            isUpdated,
+            isPublic
         })),
         onSetRemixedProjectInfo: (loaded, name, author) => dispatch(setRemixedProjectInfo({
             loaded,

@@ -67,8 +67,12 @@ const getLocalStorage = key => {
 
 const readHashProjectId = () => {
     const match = location.hash.slice(1);
-    return match === '' ? null : match;
+    if (match !== '') return match;
+    // Blockaburra main-domain editor: /projects/<id>/editor
+    const pathMatch = location.pathname.match(/^\/projects\/(\d+)\/editor\/?$/);
+    return pathMatch ? pathMatch[1] : null;
 };
+const isMainDomainEditor = () => location.pathname.startsWith('/projects/');
 
 class Router {
     constructor ({onSetProjectId, onSetIsPlayerOnly, onSetIsFullScreen}) {
@@ -116,7 +120,8 @@ class FileHashRouter extends HashRouter {
         if (pathName === this.playerPath) {
             this.onSetIsPlayerOnly(true);
             this.onSetIsFullScreen(false);
-        } else if (pathName === this.editorPath) {
+        } else if (pathName === this.editorPath ||
+            /^\/projects\/(\d+\/)?editor\/?$/.test(pathName)) {
             this.onSetIsPlayerOnly(false);
             this.onSetIsFullScreen(false);
         } else if (pathName === this.playgroundPath) {
@@ -129,6 +134,18 @@ class FileHashRouter extends HashRouter {
     }
 
     generateURL ({projectId, isPlayerOnly, isFullScreen}) {
+        // Blockaburra main domain: keep Scratch-style editor URLs.
+        if (isMainDomainEditor() && !isPlayerOnly && !isFullScreen) {
+            return projectId !== '0'
+                ? `/projects/${projectId}/editor${location.search}`
+                : `/projects/editor${location.search}`;
+        }
+        if (isMainDomainEditor() && isFullScreen) {
+            return `/projects/fullscreen.html${location.search}${projectId !== '0' ? `#${projectId}` : ''}`;
+        }
+        if (isMainDomainEditor() && isPlayerOnly) {
+            return `/projects/index.html${location.search}${projectId !== '0' ? `#${projectId}` : ''}`;
+        }
         let newPathname = '';
         let newHash = '';
 

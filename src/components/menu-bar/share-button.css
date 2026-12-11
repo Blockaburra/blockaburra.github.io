@@ -48,3 +48,16 @@
     animation-duration: 1s;
     animation-iteration-count: infinite;
 }
+.share-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.save-status {
+    color: $ui-white;
+    font-size: 0.8rem;
+    margin-right: 0.5rem;
+    white-space: nowrap;
+    cursor: pointer;
+}

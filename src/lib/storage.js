@@ -80,8 +80,16 @@ class Storage extends ScratchStorage {
         this.projectId = projectId;
     }
     getProjectGetConfig(projectAsset) {
-        // projectHost ends in "projectID", so we add the equals
-        return `${this.projectHost}=${projectAsset.assetId}${blockaburraAuthQuery()}`;
+        // projectHost ends in "projectID", so we add the equals.
+        // On the main domain the login token is in localStorage; send it
+        // so owners can load their private projects. bauth still works
+        // as a fallback (old editor domain / shared private links).
+        const url = `${this.projectHost}=${projectAsset.assetId}${blockaburraAuthQuery()}`;
+        try {
+            const token = localStorage.getItem("token");
+            if (token) return {url, headers: {Authorization: `Bearer ${token}`}};
+        } catch (e) { /* ignore */ }
+        return url;
     }
     setAssetHost(assetHost) {
         this.assetHost = assetHost;
@@ -91,14 +99,24 @@ class Storage extends ScratchStorage {
             return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;
         }
 
-        return `${this.assetHost}/${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery()}`;
+        const url = `${this.assetHost}/${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery()}`;
+        try {
+            const token = localStorage.getItem("token");
+            if (token) return {url, headers: {Authorization: `Bearer ${token}`}};
+        } catch (e) { /* ignore */ }
+        return url;
     }
     getAssetBackupGetConfig(asset) {
         if (!this.projectId) {
             return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;
         }
 
-        return `https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/backupassetget?asset_name=${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery("&")}`;
+        const url = `https://blockaburra-api.blockaburra.workers.dev/api/v1/projects/backupassetget?asset_name=${this.projectId}_${asset.assetId}.${asset.dataFormat}${blockaburraAuthQuery("&")}`;
+        try {
+            const token = localStorage.getItem("token");
+            if (token) return {url, headers: {Authorization: `Bearer ${token}`}};
+        } catch (e) { /* ignore */ }
+        return url;
     }
     getScratchAssetGetConfig(asset) {
         return `https://assets.scratch.mit.edu/internalapi/asset/${asset.assetId}.${asset.dataFormat}/get/`;
