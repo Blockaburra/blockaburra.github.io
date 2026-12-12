@@ -66,11 +66,16 @@ const getLocalStorage = key => {
 };
 
 const readHashProjectId = () => {
-    const match = location.hash.slice(1);
-    if (match !== '') return match;
-    // Blockaburra main-domain editor: /projects/<id>/editor
+    // Blockaburra main-domain editor: /projects/<id>/editor — the path
+    // id is authoritative. A stale hash (left over from an earlier
+    // project or a copied link) must never override it, otherwise
+    // reloading/reopening loads the wrong (or a deleted) project and
+    // shows "couldn't be found".
     const pathMatch = location.pathname.match(/^\/projects\/(\d+)\/editor\/?$/);
-    return pathMatch ? pathMatch[1] : null;
+    if (pathMatch) return pathMatch[1];
+    const match = location.hash.slice(1).split('?')[0];
+    if (/^\d+$/.test(match)) return match;
+    return null;
 };
 const isMainDomainEditor = () => location.pathname.startsWith('/projects/');
 

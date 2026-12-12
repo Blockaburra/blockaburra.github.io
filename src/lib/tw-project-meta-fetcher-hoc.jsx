@@ -22,8 +22,15 @@ function APIProjectToReadableProject(apiProject) {
 const bauthQuery = () => {
     try {
         const fromUrl = new URLSearchParams(location.search).get('bauth');
-        if (fromUrl) sessionStorage.setItem('blockaburra_bauth', fromUrl);
-        const token = fromUrl || sessionStorage.getItem('blockaburra_bauth');
+        const pathId = (location.pathname.match(/^\/projects\/(\d+)\/editor/) || [])[1] || '';
+        if (fromUrl) {
+            sessionStorage.setItem('blockaburra_bauth', fromUrl);
+            sessionStorage.setItem('blockaburra_bauth_project', pathId);
+        }
+        const storedFor = sessionStorage.getItem('blockaburra_bauth_project');
+        const token = fromUrl ||
+            (!pathId || !storedFor || storedFor === pathId
+                ? sessionStorage.getItem('blockaburra_bauth') : null);
         return token ? `&bauth=${encodeURIComponent(token)}` : '';
     } catch { return ''; }
 };

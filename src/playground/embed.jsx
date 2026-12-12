@@ -13,10 +13,10 @@ import GUI from './render-gui.jsx';
 import appTarget from './app-target';
 
 const getProjectId = () => {
-    // For compatibility reasons, we first look at the hash.
-    // eg. https://turbowarp.org/embed.html#1
-    const hashMatch = location.hash.slice(1);
-    if (hashMatch !== '') {
+    // Numeric hash only (eg. embed.html#1); ignore stale/non-numeric
+    // hashes so the player never tries to load a bogus project id.
+    const hashMatch = location.hash.slice(1).split('?')[0];
+    if (/^\d+$/.test(hashMatch)) {
         return hashMatch;
     }
     // Otherwise, we'll recreate what "wildcard" routing does.
