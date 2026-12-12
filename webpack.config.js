@@ -13,6 +13,52 @@ var autoprefixer = require('autoprefixer');
 var postcssVars = require('postcss-simple-vars');
 var postcssImport = require('postcss-import');
 
+
+// Blockaburra is a fork: vendor dependencies (scratch-vm/blocks) and some
+// library data still contain links to the original site. Rewrite those
+// hosts to Blockaburra equivalents in every emitted JS bundle so shipped
+// code never sends users/browsers to penguinmod.com. Upstream credit text
+// ("PenguinMod" name in credits/licences) is intentionally kept.
+const BLOCKABURRA_URL_REPLACEMENTS = [
+    ['https://projects.penguinmod.com/api/v1', 'https://blockaburra-api.blockaburra.workers.dev/api/v1'],
+    ['https://projects.penguinmod.com', 'https://blockaburra.pages.dev'],
+    ['https://studio.penguinmod.com/PenguinMod-Packager', 'https://blockaburra.pages.dev/packager'],
+    ['https://studio.penguinmod.com/#', 'https://blockaburra.pages.dev/project?id='],
+    ['https://studio.penguinmod.com', 'https://blockaburra.pages.dev/projects/editor'],
+    ['https://extensions.penguinmod.com', 'https://blockaburra.pages.dev/ext-proxy/extensions'],
+    ['https://library.penguinmod.com', 'https://blockaburra.pages.dev/ext-proxy/library'],
+    ['https://storage-ext.penguinmod.com', 'https://blockaburra.pages.dev/ext-proxy/storage-ext'],
+    ['https://docs.penguinmod.com', 'https://blockaburra.pages.dev/ext-proxy/docs'],
+    ['https://sharkpools-extensions.penguinmod.com', 'https://blockaburra.pages.dev/ext-proxy/sharkpools-extensions'],
+    ['https://penguinmod.com/embed/vote', 'https://blockaburra.pages.dev/embed/vote'],
+    ['https://penguinmod.com/dump', 'https://blockaburra.pages.dev/ext-proxy/dump'],
+    ['https://penguinmod.com/donate', 'https://blockaburra.pages.dev/support'],
+    ['https://penguinmod.com', 'https://blockaburra.pages.dev'],
+    ['http://penguinmod.com', 'https://blockaburra.pages.dev'],
+    ['penguinmod.com', 'blockaburra.pages.dev']
+];
+class BlockaburraUrlsPlugin {
+    apply(compiler) {
+        compiler.hooks.emit.tap('BlockaburraUrlsPlugin', compilation => {
+            for (const name of Object.keys(compilation.assets)) {
+                if (!name.endsWith('.js')) continue;
+                let code = compilation.assets[name].source();
+                if (typeof code !== 'string') code = code.toString();
+                let changed = false;
+                for (const [from, to] of BLOCKABURRA_URL_REPLACEMENTS) {
+                    if (code.includes(from)) { code = code.split(from).join(to); changed = true; }
+                }
+                if (changed) {
+                    compilation.assets[name] = {
+                        source: () => code,
+                        size: () => code.length
+                    };
+                }
+            }
+        });
+    }
+}
+
 const STATIC_PATH = process.env.STATIC_PATH || '/static';
 
 let root = process.env.ROOT || '';
@@ -193,12 +239,13 @@ module.exports = [
             }),
             new HtmlWebpackPlugin({
                 chunks: ['credits'], template: 'src/playground/simple.ejs', filename: 'credits.html',
-                title: 'PenguinMod & TurboWarp Credits', noSplash: true, ...htmlWebpackPluginCommon
+                title: 'Blockaburra Credits', noSplash: true, ...htmlWebpackPluginCommon
             }),
             new CopyWebpackPlugin({ patterns: [{ from: 'static', to: '' }] }),
             new CopyWebpackPlugin({ patterns: [{ from: 'node_modules/scratch-blocks/media', to: 'static/blocks-media' }] }),
             new CopyWebpackPlugin({ patterns: [{ from: 'extensions/**', to: 'static', context: 'src/examples' }] }),
-            new TWGenerateServiceWorkerPlugin()
+            new TWGenerateServiceWorkerPlugin(),
+            new BlockaburraUrlsPlugin()
         ])
     })
 ];

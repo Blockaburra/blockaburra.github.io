@@ -234,9 +234,9 @@ const menuItems = [
     },
     {
         name: 'Pen+',
-        extensionId: 'https://extensions.penguinmod.com/extensions/ObviousAlexC/PenPlus.js',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/ObviousAlexC/PenPlus.js',
         tags: ['categoryexpansion', 'graphics'],
-        iconURL: 'https://extensions.penguinmod.com/images/ObviousAlexC/PenPlus.svg',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/ObviousAlexC/PenPlus.svg',
         description: 'An extension to the Pen category! Adds blocks for drawing triangles using textures and tints, drawing images and editing their pixels, etc.',
         featured: true,
         extDeveloper: 'pinksheep2917'
@@ -253,8 +253,8 @@ const menuItems = [
     },
     {
         name: 'Iris Text',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/iris-text.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Gen1x/iris-text.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Gen1x/iris-text.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Gen1x/iris-text.avif',
         tags: ['penguinmod', 'graphics'],
         description: 'A heavily-expanded text engine loosely based on Animated Text! Adds support for rich text, per-character control, and more!',
         extDeveloper: 'Gen1xLol',
@@ -374,8 +374,8 @@ const menuItems = [
     },
     {
         name: 'Resolution',
-        extensionId: 'https://extensions.penguinmod.com/extensions/DogeisCut/Resolution.js',
-        iconURL: 'https://extensions.penguinmod.com/images/DogeisCut/Resolution.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/DogeisCut/Resolution.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/DogeisCut/Resolution.svg',
         tags: ['penguinmod', 'graphics'],
         description: 'Provides utility blocks that simplify the creation of projects with dynamic resolution support.',
         extDeveloper: 'DogeisCut',
@@ -419,7 +419,7 @@ const menuItems = [
     },
     {
         name: 'Sound Waves',
-        extensionId: 'https://extensions.penguinmod.com/extensions/SharkPool/Sound-Waves.js',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/SharkPool/Sound-Waves.js',
         iconURL: spSoundWaveIcon,
         tags: ['penguinmod', 'noisemaker'],
         description: 'Make sounds with oscillators!',
@@ -428,8 +428,8 @@ const menuItems = [
     },
     {
         name: 'Beat Sync',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/beat_sync.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Gen1x/beat_sync.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Gen1x/beat_sync.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Gen1x/beat_sync.avif',
         tags: ['penguinmod'],
         description: 'An extension designed to let you sync anything in your project to a musical beat, with incredible precision.',
         extDeveloper: 'Gen1xLol',
@@ -437,8 +437,8 @@ const menuItems = [
     },
     {
         name: 'TurboSynth',
-        extensionId: 'https://extensions.penguinmod.com/extensions/NishiOwO/turbosynth.js',
-        iconURL: 'https://extensions.penguinmod.com/images/NishiOwO/turbosynth.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/NishiOwO/turbosynth.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/NishiOwO/turbosynth.svg',
         tags: ['penguinmod', 'noisemaker'],
         description: 'Synthesizer that uses TurboSynth.',
         extDeveloper: 'NishiOwO',
@@ -547,8 +547,8 @@ const menuItems = [
     },
     {
         name: 'ODE',
-        extensionId: 'https://extensions.penguinmod.com/extensions/NishiOwO/ode.js',
-        iconURL: 'https://extensions.penguinmod.com/images/NishiOwO/ode.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/NishiOwO/ode.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/NishiOwO/ode.svg',
         tags: ['penguinmod', '3d'],
         description: '3D physics using ODE.',
         extDeveloper: 'NishiOwO',
@@ -574,8 +574,8 @@ const menuItems = [
     },
     {
         name: 'Tile Grids',
-        extensionId: 'https://extensions.penguinmod.com/extensions/SharkPool/Tile-Grids.js',
-        iconURL: 'https://extensions.penguinmod.com/images/SharkPool/Tile-Grids.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/SharkPool/Tile-Grids.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/SharkPool/Tile-Grids.svg',
         tags: ['penguinmod'],
         description: 'Place sprites on grids.',
         extDeveloper: 'SharkPool-SP',
@@ -593,8 +593,8 @@ const menuItems = [
     },
     {
         name: 'Lighting',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/lighting.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Gen1x/lighting.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Gen1x/lighting.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Gen1x/lighting.avif',
         tags: ['penguinmod', 'graphics'],
         description: 'A fast, powerful and easy-to-use lighting engine powered by WebGL!',
         extDeveloper: 'Gen1xLol',
@@ -681,7 +681,7 @@ const menuItems = [
     },
     {
         name: 'Font Manager',
-        extensionId: 'https://extensions.penguinmod.com/extensions/SharkPool/Font-Manager.js',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/SharkPool/Font-Manager.js',
         iconURL: spFontManagerIcon,
         tags: ['penguinmod', 'graphics'],
         description: 'Manage, create, and delete fonts.',
@@ -710,10 +710,10 @@ const menuItems = [
     },
     {
         name: 'CloudLink',
-        extensionId: 'https://extensions.penguinmod.com/extensions/MikeDev101/cloudlink.js',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/MikeDev101/cloudlink.js',
         tags: ['turbowarp', 'penguinmod'],
         insetIconURL: cloudlinkIcon,
-        iconURL: 'https://extensions.penguinmod.com/images/MikeDev101/cloudlink.svg',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/MikeDev101/cloudlink.svg',
         description: 'A powerful WebSocket extension for Scratch.',
         featured: true,
         extDeveloper: 'MikeDev',
@@ -729,8 +729,8 @@ const menuItems = [
     },
     {
         name: 'Pang API',
-        extensionId: 'https://extensions.penguinmod.com/extensions/SammerLOL/pangapi.js',
-        iconURL: 'https://extensions.penguinmod.com/images/SammerLOL/pangapi.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/SammerLOL/pangapi.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/SammerLOL/pangapi.avif',
         tags: ['penguinmod'],
         description: 'Fetch information from the PenguinMod API.',
         extDeveloper: 'oc9x97, Ianyourgod',
@@ -738,8 +738,8 @@ const menuItems = [
     },
     {
         name: '3D Math',
-        extensionId: 'https://extensions.penguinmod.com/extensions/ObviousAlexC/3DMath.js',
-        iconURL: 'https://extensions.penguinmod.com/images/ObviousAlexC/3DMath.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/ObviousAlexC/3DMath.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/ObviousAlexC/3DMath.svg',
         tags: ['penguinmod', '3d', 'graphics', 'math'],
         description: 'A handful of utilities for making your own sprite-based 3D engine.',
         extDeveloper: 'pinksheep2917',
@@ -747,8 +747,8 @@ const menuItems = [
     },
     {
         name: 'Random Utilities',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/random_utils.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Gen1x/randomutils.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Gen1x/random_utils.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Gen1x/randomutils.avif',
         tags: ['penguinmod'],
         description: 'Many blocks related to generating random values, including seed-based number generation, true number generation, UUID\'s, random strings, etc.',
         extDeveloper: 'G1nX',
@@ -925,8 +925,8 @@ const menuItems = [
     },
     {
         name: 'Array Buffers',
-        extensionId: 'https://extensions.penguinmod.com/extensions/AndrewGaming587/agBuffer.js',
-        iconURL: 'https://extensions.penguinmod.com/images/AndrewGaming587/agBuffer.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/AndrewGaming587/agBuffer.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/AndrewGaming587/agBuffer.svg',
         tags: ['penguinmod', 'datamgmt'],
         description: 'Read, parse, and write raw data efficiently using Array Buffers',
         extDeveloper: 'AndrewScripter587',
@@ -935,8 +935,8 @@ const menuItems = [
     },
     {
         name: 'Objects',
-        extensionId: 'https://extensions.penguinmod.com/extensions/DogeisCut/dogeiscutObject.js',
-        iconURL: 'https://extensions.penguinmod.com/images/DogeisCut/dogeiscutObject.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/DogeisCut/dogeiscutObject.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/DogeisCut/dogeiscutObject.svg',
         tags: ['penguinmod', 'datamgmt'],
         description: 'Store data efficiently in multi-purpose objects.',
         extDeveloper: 'DogeisCut',
@@ -944,8 +944,8 @@ const menuItems = [
     },
     {
         name: 'Sets',
-        extensionId: 'https://extensions.penguinmod.com/extensions/DogeisCut/dogeiscutSet.js',
-        iconURL: 'https://extensions.penguinmod.com/images/DogeisCut/dogeiscutSet.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/DogeisCut/dogeiscutSet.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/DogeisCut/dogeiscutSet.svg',
         tags: ['penguinmod', 'datamgmt'],
         description: 'Store non-repeating, unordered data super efficiently in sets.',
         extDeveloper: 'DogeisCut',
@@ -999,8 +999,8 @@ const menuItems = [
     },
     {
         name: '3D Vectors & Quaternions',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Div/divVecQuat.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Div/divVecQuat.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Div/divVecQuat.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Div/divVecQuat.svg',
         tags: ['penguinmod', '3d', 'datamgmt', 'math'],
         description: 'Perform 3D Math and Rotations with Vectors and Quaternions',
         extDeveloper: 'Dicuo',
@@ -1045,8 +1045,8 @@ const menuItems = [
     },
     {
         name: 'Iterators',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Div/divIterators.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Div/divIterators.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Div/divIterators.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Div/divIterators.svg',
         tags: ['penguinmod', 'datamgmt'],
         description: 'Transform and iterate over different types of collections and more.',
         extDeveloper: 'Dicuo',
@@ -1054,8 +1054,8 @@ const menuItems = [
     },
     {
         name: 'Regular Expressions',
-        extensionId: 'https://extensions.penguinmod.com/extensions/DogeisCut/dogeiscutRegularExpressions.js',
-        iconURL: 'https://extensions.penguinmod.com/images/DogeisCut/dogeiscutRegularExpressions.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/DogeisCut/dogeiscutRegularExpressions.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/DogeisCut/dogeiscutRegularExpressions.svg',
         tags: ['penguinmod'],
         description: 'Create, modify, filter, and more with the new regular expression type.',
         extDeveloper: 'DogeisCut',
@@ -1063,8 +1063,8 @@ const menuItems = [
     },
     {
         name: 'Date Format',
-        extensionId: 'https://extensions.penguinmod.com/extensions/ddededodediamante/dateFormatV2.js',
-        iconURL: 'https://extensions.penguinmod.com/images/ddededodediamante/dateFormat.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/ddededodediamante/dateFormatV2.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/ddededodediamante/dateFormat.svg',
         tags: ['penguinmod', 'datamgmt'],
         description: 'Manage, format and compare dates.',
         extDeveloper: 'ddededodediamante',
@@ -1072,8 +1072,8 @@ const menuItems = [
     },
     {
         name: 'Device Motion',
-        extensionId: 'https://extensions.penguinmod.com/extensions/gaimerI17/DeviceMotion.js',
-        iconURL: 'https://extensions.penguinmod.com/images/gaimerI17/DeviceMotion.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/gaimerI17/DeviceMotion.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/gaimerI17/DeviceMotion.avif',
         tags: ['penguinmod', 'hardware'],
         description: 'Use Device Motion API to get rotation or movement of the device. Works best on mobile devices.',
         extDeveloper: 'gaimerI',
@@ -1081,8 +1081,8 @@ const menuItems = [
     },
     {
         name: 'MIDI Controller',
-        extensionId: 'https://extensions.penguinmod.com/extensions/electricfuzzball_pm/MIDI.js',
-        iconURL: 'https://extensions.penguinmod.com/images/electricfuzzball_pm/MIDI.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/electricfuzzball_pm/MIDI.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/electricfuzzball_pm/MIDI.svg',
         tags: ['penguinmod', 'hardware'],
         description: 'Use a MIDI keyboard to interact with projects!',
         extDeveloper: 'FloppyDisk-OSC',
@@ -1257,7 +1257,7 @@ const menuItems = [
                 id="pm.extraLibraryExtensions.name"
             />
         ),
-        href: 'https://extensions.penguinmod.com/?editor=true',
+        href: 'https://blockaburra.pages.dev/ext-proxy/extensions/?editor=true',
         extensionId: 'special_penguinmodExtensionLibrary',
         iconURL: penguinmodLibraryExtensionIcon,
         description: (
@@ -1363,8 +1363,8 @@ const menuItems = [
     },
     {
         name: 'Extra Mathematics',
-        extensionId: 'https://extensions.penguinmod.com/extensions/jwklong/mathematics.js',
-        iconURL: 'https://extensions.penguinmod.com/images/jwklong/mathematics.avif',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/jwklong/mathematics.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/jwklong/mathematics.avif',
         tags: ['penguinmod', 'categoryexpansion', 'math'],
         description: 'Complicated maths extension for nerds.',
         extDeveloper: 'jwklong',
@@ -1372,8 +1372,8 @@ const menuItems = [
     },
     {
         name: 'All Menus',
-        extensionId: 'https://extensions.penguinmod.com/extensions/Lily/AllMenus.js',
-        iconURL: 'https://extensions.penguinmod.com/images/Lily/AllMenus.svg',
+        extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Lily/AllMenus.js',
+        iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Lily/AllMenus.svg',
         tags: ['penguinmod'],
         description: 'Every dropdown menu for each block, in one extension.',
         extDeveloper: 'LilyMakesThings',
@@ -1504,7 +1504,7 @@ if (IsLocal || IsLiveTests) {
         {
             name: 'Christmas',
             extensionId: 'jgChristmas',
-            iconURL: 'https://extensions.penguinmod.com/images/JeremyGamer13/christmas.avif',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/JeremyGamer13/christmas.avif',
             tags: ['penguinmod', 'joke'],
             description: 'hooraye',
             featured: true
@@ -1512,7 +1512,7 @@ if (IsLocal || IsLiveTests) {
         {
             name: 'an amazing extension',
             extensionId: 'jgBestExtension',
-            iconURL: 'https://extensions.penguinmod.com/images/JeremyGamer13/epic.avif',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/JeremyGamer13/epic.avif',
             internetConnectionRequired: true,
             tags: ['penguinmod', 'joke'],
             description: 'this is SUCH A GOOD EXTENSION USE IT NOW',
@@ -1520,16 +1520,16 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'Epic utilities',
-            extensionId: 'https://extensions.penguinmod.com/extensions/SharkPool/AprilFools.js',
-            iconURL: 'https://extensions.penguinmod.com/images/JeremyGamer13/epicutils.avif',
+            extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/SharkPool/AprilFools.js',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/JeremyGamer13/epicutils.avif',
             tags: ['penguinmod', 'joke'],
             description: 'the super good utilities brought to you by todays sponsor sharkpool (the epic utilities)',
             featured: true
         },
         {
             name: 'CATS',
-            extensionId: 'https://extensions.penguinmod.com/extensions/Gen1x/CATS.js',
-            iconURL: 'https://extensions.penguinmod.com/images/Gen1x/cats.avif',
+            extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Gen1x/CATS.js',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/Gen1x/cats.avif',
             tags: ['penguinmod', 'joke'],
             description: 'Blocks related to cats.',
             extDeveloper: 'G1nX',
@@ -1547,8 +1547,8 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'image blocks',
-            extensionId: 'https://extensions.penguinmod.com/extensions/Ashime/funneimageblocks.js',
-            iconURL: 'https://extensions.penguinmod.com/images/JeremyGamer13/screenshot1.avif',
+            extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/Ashime/funneimageblocks.js',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/extensions/images/JeremyGamer13/screenshot1.avif',
             tags: ['penguinmod', 'joke'],
             internetConnectionRequired: true,
             description: 'who needs cat blocks when you have penguin block',
@@ -1557,8 +1557,8 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'fire in the hole',
-            extensionId: 'https://extensions.penguinmod.com/extensions/JeremyGamer13/FireInTheHole.js',
-            iconURL: 'https://library.penguinmod.com/files/emojis/cluelesssmile.png',
+            extensionId: 'https://blockaburra.pages.dev/ext-proxy/extensions/extensions/JeremyGamer13/FireInTheHole.js',
+            iconURL: 'https://blockaburra.pages.dev/ext-proxy/library/files/emojis/cluelesssmile.png',
             tags: ['penguinmod', 'joke'],
             internetConnectionRequired: true,
             description: 'april fools took too long man this joke is not funny anymore',
@@ -1582,7 +1582,7 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'Test Extension Loader',
-            href: 'https://studio.penguinmod.com/loadExt.html',
+            href: 'https://blockaburra.pages.dev/projects/editor',
             extensionId: 'special_testExtensionLibrary',
             iconURL: defaultExtensionIcon,
             description: 'Test loading extensions from a library. For developers.',
@@ -1590,7 +1590,7 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'Editor',
-            href: 'https://studio.penguinmod.com/editor.html',
+            href: 'https://blockaburra.pages.dev/projects/editor',
             extensionId: 'special_editorExtensionLibrary',
             iconURL: penguinmodLibraryExtensionIcon,
             description: 'Opens the editor with this tab as the parent, still with the library opened. For developers.',

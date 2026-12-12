@@ -58,7 +58,7 @@ const Credits = () => (
     <main className={styles.main}>
         <header className={styles.headerContainer}>
             <h1 className={styles.headerText}>
-                PenguinMod Credits
+                Blockaburra Credits
             </h1>
         </header>
         <section>
@@ -86,8 +86,8 @@ const Credits = () => (
                 You do not need to support PenguinMod if you do not want to, but it will help us run the services that power
                 our project sharing and other online features.
             </p>
-            <a href="https://penguinmod.com/support">
-                Support PenguinMod
+            <a href="https://blockaburra.pages.dev/support">
+                Support Blockaburra
             </a>
             <br></br>
             <UserList users={UserData.pmSupporters} golden={true} />
@@ -124,7 +124,7 @@ const Credits = () => (
             </a>
             <h2>Domain Provider</h2>
             <p>
-                <a href="https://penguinmod.com">penguinmod.com</a> (and any
+                <a href="https://blockaburra.pages.dev">blockaburra.pages.dev</a> (and any
                 subdomains) are currently provided by{" "}
                 <a href="https://github.com/jeremygamer13">JeremyGamer13</a>.
                 <br></br>
@@ -161,7 +161,7 @@ const Credits = () => (
                 All PenguinMod costumes are downloaded or created from:
                 <ul>
                     <li><a href="https://publicdomainvectors.org/">https://publicdomainvectors.org/</a></li>
-                    <li><a href="https://discord.gg/NZ9MBMYTZh">User-submissions from the PenguinMod Discord Server</a></li>
+                    <li>User-submissions from the upstream PenguinMod Discord Server</li>
                     <li>The PenguinMod Developers</li>
                 </ul>
                 All costumes exclusive to PenguinMod are included under Public Domain licenses or licenses such as MIT and CC0.
@@ -176,7 +176,7 @@ const Credits = () => (
                     <li><a href="https://freesound.org/">https://freesound.org/</a></li>
                     <li><a href="https://opengameart.org/">https://opengameart.org/</a> (only Public Domain ones)</li>
                     <li><a href="https://archive.org/">https://archive.org/</a></li>
-                    <li><a href="https://discord.gg/NZ9MBMYTZh">User-submissions from the PenguinMod Discord Server</a></li>
+                    <li>User-submissions from the upstream PenguinMod Discord Server</li>
                     <li>The PenguinMod Developers</li>
                 </ul>
                 All sounds exclusive to PenguinMod are included under Public Domain licenses or licenses such as MIT and CC0.

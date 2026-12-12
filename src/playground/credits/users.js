@@ -8,8 +8,8 @@ const shuffle = list => {
     return list;
 };
 
-const brokenImage = "https://penguinmod.com/unknown_user.png";
-const brokenHref = "https://studio.penguinmod.com/credits.html#";
+const brokenImage = "https://blockaburra.pages.dev/blockaburra-logo.svg";
+const brokenHref = "https://blockaburra.pages.dev/projects/credits.html#";
 export default {
     addonDevelopers: shuffle([
         {
@@ -371,8 +371,8 @@ export default {
         },
         {
             text: 'NamelessCat',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=cat`,
-            href: "https://penguinmod.com/profile?user=cat",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=cat`,
+            href: "https://blockaburra.pages.dev/profile?user=cat",
         },
         {
             text: 'Just-Noone',
@@ -391,13 +391,13 @@ export default {
         },
         {
             text: 'MrRedstonia',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=mrredstonia`,
-            href: "https://penguinmod.com/profile?user=mrredstonia",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=mrredstonia`,
+            href: "https://blockaburra.pages.dev/profile?user=mrredstonia",
         },
         {
             text: 'TheShovel',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=TheShovel`,
-            href: "https://penguinmod.com/profile?user=TheShovel",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=TheShovel`,
+            href: "https://blockaburra.pages.dev/profile?user=TheShovel",
         },
         {
             text: 'SmolBoi37',
@@ -406,8 +406,8 @@ export default {
         },
         {
             text: 'GigantTech',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=GigantTech`,
-            href: "https://penguinmod.com/profile?user=GigantTech",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=GigantTech`,
+            href: "https://blockaburra.pages.dev/profile?user=GigantTech",
         },
         {
             text: 'hacker_anonimo',
@@ -441,8 +441,8 @@ export default {
         },
         {
             text: 'DenPlayTS',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=denplayts`,
-            href: "https://penguinmod.com/profile?user=denplayts",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=denplayts`,
+            href: "https://blockaburra.pages.dev/profile?user=denplayts",
         },
         {
             text: 'Tsalbre',
@@ -451,8 +451,8 @@ export default {
         },
         {
             text: 'MubiLop',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=MubiLop`,
-            href: "https://penguinmod.com/profile?user=MubiLop",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=MubiLop`,
+            href: "https://blockaburra.pages.dev/profile?user=MubiLop",
         },
         {
             text: 'TLP136',
@@ -481,8 +481,8 @@ export default {
         },
         {
             text: 'ImNotScratchY_lolol',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=ImNotScratchY_lolol`,
-            href: "https://penguinmod.com/profile?user=ImNotScratchY_lolol",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=ImNotScratchY_lolol`,
+            href: "https://blockaburra.pages.dev/profile?user=ImNotScratchY_lolol",
         },
         {
             text: 'justablock',
@@ -491,13 +491,13 @@ export default {
         },
         {
             text: 'inventionpro',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=inventionpro`,
-            href: "https://penguinmod.com/profile?user=inventionpro",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=inventionpro`,
+            href: "https://blockaburra.pages.dev/profile?user=inventionpro",
         },
         {
             text: 'SkyBuilder1717',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=SkyBuilder1717`,
-            href: "https://penguinmod.com/profile?user=SkyBuilder1717",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=SkyBuilder1717`,
+            href: "https://blockaburra.pages.dev/profile?user=SkyBuilder1717",
         },
         {
             text: 'Parham1258',
@@ -511,8 +511,8 @@ export default {
         },
         {
             text: 'Oldcoinmania',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=Oldcoinmania`,
-            href: "https://penguinmod.com/profile?user=Oldcoinmania",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=Oldcoinmania`,
+            href: "https://blockaburra.pages.dev/profile?user=Oldcoinmania",
         },
         {
             text: 'mariocraft987',
@@ -526,28 +526,28 @@ export default {
         },
         {
             text: 'enduh',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=enduh`,
-            href: "https://penguinmod.com/profile?user=enduh",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=enduh`,
+            href: "https://blockaburra.pages.dev/profile?user=enduh",
         },
         {
             text: 'riwataNOUVEAU',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=riwataNOUVEAU`,
-            href: "https://penguinmod.com/profile?user=riwataNOUVEAU",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=riwataNOUVEAU`,
+            href: "https://blockaburra.pages.dev/profile?user=riwataNOUVEAU",
         },
         {
             text: 'Prode',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=Prode`,
-            href: "https://penguinmod.com/profile?user=Prode",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=Prode`,
+            href: "https://blockaburra.pages.dev/profile?user=Prode",
         },
         {
             text: 'dotun',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=dotun`,
-            href: "https://penguinmod.com/profile?user=dotun",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=dotun`,
+            href: "https://blockaburra.pages.dev/profile?user=dotun",
         },
         {
             text: 'phi_wpentomino',
-            image: `https://projects.penguinmod.com/api/v1/users/getpfp?username=phi_wpentomino`,
-            href: "https://penguinmod.com/profile?user=phi_wpentomino",
+            image: `https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=phi_wpentomino`,
+            href: "https://blockaburra.pages.dev/profile?user=phi_wpentomino",
         },
     ]),
     pmCostumeSubmittors: shuffle([
@@ -643,8 +643,8 @@ export default {
         },
         {
             text: "Anonygoose's Dog (Max)",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=anonygoosedog",
-            href: "https://penguinmod.com/profile?user=anonygoosedog",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=anonygoosedog",
+            href: "https://blockaburra.pages.dev/profile?user=anonygoosedog",
         },
         {
             text: 'mildannerofc',
@@ -1173,13 +1173,13 @@ export default {
     pmSupporters: shuffle([
         {
             text: "jwklong",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=jwklong",
-            href: "https://penguinmod.com/profile?user=jwklong"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=jwklong",
+            href: "https://blockaburra.pages.dev/profile?user=jwklong"
         },
         {
             text: "lord cat",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=lordcat",
-            href: "https://penguinmod.com/profile?user=lordcat"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=lordcat",
+            href: "https://blockaburra.pages.dev/profile?user=lordcat"
         },
         {
             text: "qloak",
@@ -1188,13 +1188,13 @@ export default {
         },
         {
             text: "bubasxd",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=bubasxd",
-            href: "https://penguinmod.com/profile?user=bubasxd"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=bubasxd",
+            href: "https://blockaburra.pages.dev/profile?user=bubasxd"
         },
         {
             text: "anonymous_cat1",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=anonymous_cat1",
-            href: "https://penguinmod.com/profile?user=anonymous_cat1"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=anonymous_cat1",
+            href: "https://blockaburra.pages.dev/profile?user=anonymous_cat1"
         },
         {
             text: "silverstero",
@@ -1208,18 +1208,18 @@ export default {
         },
         {
             text: "jpsAR",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=jpsar",
-            href: "https://penguinmod.com/profile?user=jpsar"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=jpsar",
+            href: "https://blockaburra.pages.dev/profile?user=jpsar"
         },
         {
             text: "CarrotD1scord",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=carrotp3nguin",
-            href: "https://penguinmod.com/profile?user=carrotp3nguin"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=carrotp3nguin",
+            href: "https://blockaburra.pages.dev/profile?user=carrotp3nguin"
         },
         {
             text: "anonygoose",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=anonygoose",
-            href: "https://penguinmod.com/profile?user=anonygoose"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=anonygoose",
+            href: "https://blockaburra.pages.dev/profile?user=anonygoose"
         },
         {
             text: "legume1",
@@ -1228,18 +1228,18 @@ export default {
         },
         {
             text: "ianyourgod",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=ianyourgod",
-            href: "https://penguinmod.com/profile?user=ianyourgod"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=ianyourgod",
+            href: "https://blockaburra.pages.dev/profile?user=ianyourgod"
         },
         {
             text: "MubiLop",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=mubilop",
-            href: "https://penguinmod.com/profile?user=mubilop"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=mubilop",
+            href: "https://blockaburra.pages.dev/profile?user=mubilop"
         },
         {
             text: "thekeura",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=thekeura",
-            href: "https://penguinmod.com/profile?user=thekeura"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=thekeura",
+            href: "https://blockaburra.pages.dev/profile?user=thekeura"
         },
         {
             text: "10000000_fireflies",
@@ -1253,8 +1253,8 @@ export default {
         },
         {
             text: "jeremygamer13",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=jeremygamer13",
-            href: "https://penguinmod.com/profile?user=jeremygamer13"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=jeremygamer13",
+            href: "https://blockaburra.pages.dev/profile?user=jeremygamer13"
         },
         {
             text: "glacialtemptation",
@@ -1268,8 +1268,8 @@ export default {
         },
         {
             text: "redman13",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=redman13",
-            href: "https://penguinmod.com/profile?user=redman13"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=redman13",
+            href: "https://blockaburra.pages.dev/profile?user=redman13"
         },
         {
             text: "JoshAtticus",
@@ -1283,7 +1283,7 @@ export default {
         },
         {
             text: "mralien7893",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=mralien7893",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=mralien7893",
             href: "https://en.pronouns.page/@Mr.Alien7893"
         },
         {
@@ -1308,18 +1308,18 @@ export default {
         },
         {
             text: "koffeejava",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=koffeejava",
-            href: "https://penguinmod.com/profile?user=koffeejava"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=koffeejava",
+            href: "https://blockaburra.pages.dev/profile?user=koffeejava"
         },
         {
             text: "MrRedstonia",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=mrredstonia",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=mrredstonia",
             href: "https://mrredstonia.com/"
         },
         {
             text: "vchi5332664",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=vchi5332664",
-            href: "https://penguinmod.com/profile?user=vchi5332664"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=vchi5332664",
+            href: "https://blockaburra.pages.dev/profile?user=vchi5332664"
         },
         {
             text: "windowsbuild3r",
@@ -1333,8 +1333,8 @@ export default {
         },
         {
             text: "joe",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=joe",
-            href: "https://penguinmod.com/profile?user=joe"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=joe",
+            href: "https://blockaburra.pages.dev/profile?user=joe"
         },
         {
             text: "algebruh_35",
@@ -1343,13 +1343,13 @@ export default {
         },
         {
             text: "giganttech",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=giganttech",
-            href: "https://penguinmod.com/profile?user=giganttech"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=giganttech",
+            href: "https://blockaburra.pages.dev/profile?user=giganttech"
         },
         {
             text: "wwtv1",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=wwtv1",
-            href: "https://penguinmod.com/profile?user=wwtv1"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=wwtv1",
+            href: "https://blockaburra.pages.dev/profile?user=wwtv1"
         },
         {
             text: "freshpenguin112",
@@ -1363,8 +1363,8 @@ export default {
         },
         {
             text: "TPR",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=tpr",
-            href: "https://penguinmod.com/profile?user=tpr"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=tpr",
+            href: "https://blockaburra.pages.dev/profile?user=tpr"
         },
         {
             text: "kypo",
@@ -1373,43 +1373,43 @@ export default {
         },
         {
             text: "alpacalii",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=alpacalii",
-            href: "https://penguinmod.com/profile?user=alpacalii"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=alpacalii",
+            href: "https://blockaburra.pages.dev/profile?user=alpacalii"
         },
         {
             text: "aster",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=aster",
-            href: "https://penguinmod.com/profile?user=aster"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=aster",
+            href: "https://blockaburra.pages.dev/profile?user=aster"
         },
         {
             text: "TheShovel",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=theshovel",
-            href: "https://penguinmod.com/profile?user=theshovel"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=theshovel",
+            href: "https://blockaburra.pages.dev/profile?user=theshovel"
         },
         {
             text: "electricfuzzball_pm",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=electricfuzzball_pm",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=electricfuzzball_pm",
             href: "https://www.youtube.com/@ElectricFuzzball_YT"
         },
         {
             text: "gug.",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=kiwi",
-            href: "https://penguinmod.com/profile?user=kiwi"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=kiwi",
+            href: "https://blockaburra.pages.dev/profile?user=kiwi"
         },
         {
             text: "aubreymcleen",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=aubreymcleen",
-            href: "https://penguinmod.com/profile?user=aubreymcleen"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=aubreymcleen",
+            href: "https://blockaburra.pages.dev/profile?user=aubreymcleen"
         },
         {
             text: "kylomaskgamer",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=kylomaskgamer",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=kylomaskgamer",
             href: "https://kylomaskgamer.ca/"
         },
         {
             text: "dotun",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=dotun",
-            href: "https://penguinmod.com/profile?user=dotun"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=dotun",
+            href: "https://blockaburra.pages.dev/profile?user=dotun"
         },
         {
             text: "dillonr",
@@ -1423,8 +1423,8 @@ export default {
         },
         {
             text: "rooonym",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=rooonym",
-            href: "https://penguinmod.com/profile?user=rooonym"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=rooonym",
+            href: "https://blockaburra.pages.dev/profile?user=rooonym"
         },
         {
             text: "DogeisCut",
@@ -1433,43 +1433,43 @@ export default {
         },
         {
             text: "Janix",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=janix",
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=janix",
             href: "https://www.youtube.com/@GDJarnixys"
         },
         {
             text: "mad_d0x_",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=mad_d0x_",
-            href: "https://penguinmod.com/profile?user=mad_d0x_"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=mad_d0x_",
+            href: "https://blockaburra.pages.dev/profile?user=mad_d0x_"
         },
         {
             text: "NishiFishy",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=nishifishy",
-            href: "https://penguinmod.com/profile?user=nishifishy"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=nishifishy",
+            href: "https://blockaburra.pages.dev/profile?user=nishifishy"
         },
         {
             text: "wavis_shr",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=wavis_shr",
-            href: "https://penguinmod.com/profile?user=wavis_shr"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=wavis_shr",
+            href: "https://blockaburra.pages.dev/profile?user=wavis_shr"
         },
         {
             text: "soup",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=soup",
-            href: "https://penguinmod.com/profile?user=soup"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=soup",
+            href: "https://blockaburra.pages.dev/profile?user=soup"
         },
         {
             text: "malachite",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=malachite",
-            href: "https://penguinmod.com/profile?user=malachite"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=malachite",
+            href: "https://blockaburra.pages.dev/profile?user=malachite"
         },
         {
             text: "bread_os",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=bread_os",
-            href: "https://penguinmod.com/profile?user=bread_os"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=bread_os",
+            href: "https://blockaburra.pages.dev/profile?user=bread_os"
         },
         {
             text: "cubey",
-            image: "https://projects.penguinmod.com/api/v1/users/getpfp?username=cubey",
-            href: "https://penguinmod.com/profile?user=cubey"
+            image: "https://blockaburra-api.blockaburra.workers.dev/api/v1/users/getpfp?username=cubey",
+            href: "https://blockaburra.pages.dev/profile?user=cubey"
         }
     ]),
 };
