@@ -111,7 +111,7 @@ const SBFileUploaderHOC = function (WrappedComponent) {
                 
                 // pm: Some bad browsers block any file type (Safari) so we need to only add .accept for those which can handle it properly
                 if (isTypeFilterAvailable()) {
-                    this.inputElement.accept = '.sb,.sb2,.sb3,.pm,.pmp';
+                    this.inputElement.accept = '.bbc,.sb,.sb2,.sb3,.pm,.pmp';
                 }
 
                 this.inputElement.style = 'display: none;';
@@ -231,7 +231,7 @@ const SBFileUploaderHOC = function (WrappedComponent) {
                     // Don't update file handle until after confirming replace.
                     const handle = thisFileInput.handle;
                     if (handle) {
-                        if (this.fileToUpload.name.endsWith('.pm') || this.fileToUpload.name.endsWith('.bbc', '.pmp')) {
+                        if (this.fileToUpload.name.endsWith('.pm') || this.fileToUpload.name.endsWith('.bbc') || this.fileToUpload.name.endsWith('.pmp')) {
                             this.props.onSetFileHandle(handle);
                         } else {
                             this.props.onSetFileHandle(null);
