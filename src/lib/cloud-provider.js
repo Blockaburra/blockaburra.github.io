@@ -21,7 +21,13 @@ class CloudProvider {
      */
     constructor (cloudHost, vm, username, projectId) {
         this.vm = vm;
-        this.username = anonymizeUsername(username);
+        // Blockaburra: prefer the signed-in username (same origin as Home)
+        // so the (username) block and cloud updates use the real account.
+        let bbUsername = null;
+        try {
+            bbUsername = localStorage.getItem('username');
+        } catch (e) { /* ignore */ }
+        this.username = anonymizeUsername(bbUsername || username);
         this.projectId = projectId;
         this.cloudHost = cloudHost;
 
@@ -51,7 +57,15 @@ class CloudProvider {
             if (!this.cloudHost || (!this.cloudHost.includes('ws://') && !this.cloudHost.includes('wss://'))) {
                 this.cloudHost = (location.protocol === 'http:' ? 'ws://' : 'wss://') + this.cloudHost;
             }
-            this.connection = new WebSocket(this.cloudHost);
+            // Blockaburra cloud server authorises by project + session
+            // token (anonymous = read-only on public projects).
+            const separator = this.cloudHost.includes('?') ? '&' : '?';
+            let url = `${this.cloudHost}${separator}project_id=${encodeURIComponent(this.projectId)}`;
+            try {
+                const token = localStorage.getItem('token');
+                if (token) url += `&token=${encodeURIComponent(token)}`;
+            } catch (e) { /* ignore */ }
+            this.connection = new WebSocket(url);
         } catch (e) {
             log.warn('Websocket support is not available in this browser', e);
             this.connection = null;

@@ -8,16 +8,8 @@ import {APP_NAME} from '../../lib/brand';
 
 const hosts = [
     {
-        name: 'US East',
-        cloudHost: 'wss://clouddata.turbowarp.org'
-    },
-    {
-        name: 'EU',
-        cloudHost: 'wss://clouddata-eu.turbowarp.org',
-        provider: {
-            name: '9gr',
-            href: 'https://scratch.mit.edu/users/9gr/'
-        }
+        name: 'Blockaburra',
+        cloudHost: 'wss://blockaburra-api.blockaburra.workers.dev/cloud'
     }
 ];
 
@@ -43,7 +35,7 @@ const CloudVariableBadge = props => {
     
             <FormattedMessage
                 // eslint-disable-next-line max-len
-                defaultMessage="{APP_NAME}'s cloud variables are not connected to Scratch's. Anyone can {changeTheirUsername} to anything, so beware of impersonation."
+                defaultMessage="Cloud variables are stored on {APP_NAME}'s server and shared live with everyone viewing this project. Sign in to change them."
                 // eslint-disable-next-line max-len
                 description="Cloud variable information shown under projects with cloud variables. {changeTheirUsername} will be replaced with a link with text 'change their username' (translated)"
                 id="tw.usesCloudVariables2"
@@ -65,7 +57,7 @@ const CloudVariableBadge = props => {
             {selectedHost ? (
                 <div className={styles.servers}>
                     <FormattedMessage
-                        defaultMessage="Pick a server near you:"
+                        defaultMessage="Cloud server:"
                         description="Appears before a list of cloud variable servers in different countries"
                         id="tw.cloudServers"
                     />
@@ -110,17 +102,6 @@ const CloudVariableBadge = props => {
                 />
             )}
     
-            <a
-                target="_blank"
-                rel="noreferrer"
-                href="https://docs.turbowarp.org/cloud-variables"
-            >
-                <FormattedMessage
-                    defaultMessage="Learn more about cloud variables."
-                    description="Link for more information about cloud variables"
-                    id="tw.moreCloud"
-                />
-            </a>
         </div>
     );
 };

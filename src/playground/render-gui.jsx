@@ -1,8 +1,9 @@
 import React from 'react';
 import GUI from '../containers/gui.jsx';
 
-const searchParams = new URLSearchParams(location.search);
-const cloudHost = searchParams.get('cloud_host') || 'wss://clouddata.turbowarp.org';
+// Cloud variables live on Blockaburra's own API Worker (Durable Object
+// per project) — never Scratch/TurboWarp/PenguinMod servers.
+const cloudHost = 'wss://blockaburra-api.blockaburra.workers.dev/cloud';
 
 const RenderGUI = props => (
     <GUI
